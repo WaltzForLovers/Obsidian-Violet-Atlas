@@ -1,6 +1,6 @@
-# Example · An Obsidian knowledge workspace
+# Violet Atlas · An Obsidian knowledge workspace
 
-A dark lilac Obsidian starter vault for personal learning and career notes. Begin with empty sections, create your own notes, and watch your activity grow over time.
+A dark lilac Obsidian starter vault for personal learning and career notes. The clean vault is named `Example`: begin with empty sections, create your own notes, and watch your activity grow over time.
 
 ## What is inside
 
